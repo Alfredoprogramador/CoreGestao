@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+ <RunConfiguration>
+ <TargetFrameworkVersion>FrameworkCore10</TargetFrameworkVersion>
+ <DisableAppDomain>true</DisableAppDomain>
+ </RunConfiguration>
+ <GoogleTestAdapterSettings>
+ <PathExtensions>D:\HOME\VISUAL STUDIO DP\CoreGestao\x64\Debug</PathExtensions>
+ </GoogleTestAdapterSettings>
+</RunSettings>
